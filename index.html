@@ -4881,7 +4881,7 @@ function initHybridDemo() {
 // ============================================================================
 // 全局真品实例验证模态窗 & 金泰平台免密直跳引擎 (Direct Jump & Live Proof Engine)
 // ============================================================================
-const JINTAI_GATE_TOKEN = "6e95ff3e55611d24803014d9de77b401f191f198f9372577e58f9aa2e51771d3";
+const JINTAI_GATE_TOKEN = "";
 window.__JT_LOCAL_GW_ALIVE__ = (location.protocol === "file:" || location.hostname === "127.0.0.1" || location.hostname === "localhost");
 window.__JT_TUNNEL_BASE__ = "";
 
@@ -4894,43 +4894,43 @@ function probeLocalGateway() {
 const JINTAI_PLATFORMS = {
   portal: {
     name: "金泰四大文化视听资源库 · 国内免代理总门户",
-    localUrl: "http://127.0.0.1:18890/?jt_ok=6e95ff3e",
-    url: "https://aikingtai-ctrl.github.io/jintai-domestic-portal/?jt_ok=6e95ff3e",
+    localUrl: "http://127.0.0.1:18890/",
+    url: "https://aikingtai-ctrl.github.io/jintai-domestic-portal/",
     lanOnly: false,
     desc: "统管《中国历史文化图库》《声仓》《纪录片教学资源库》《中华文明影像库》，已自动为您写入免密通行令牌！"
   },
   history: {
     name: "《中国历史文化图库》454,420 条中文十二段考证词库",
-    localUrl: "http://127.0.0.1:18890/jintai-history-image-library/index.html?jt_ok=6e95ff3e",
-    url: "https://aikingtai-ctrl.github.io/jintai-history-image-library/index.html?jt_ok=6e95ff3e",
+    localUrl: "http://127.0.0.1:18890/jintai-history-image-library/index.html",
+    url: "https://aikingtai-ctrl.github.io/jintai-history-image-library/index.html",
     lanOnly: false,
     desc: "覆盖 9 大历史时期 × 65 级子朝代 × 12 大专业维度，点击即可在线检索并复制考证提示词。"
   },
   shengcang: {
     name: "《声仓》72,619 条原生无损影视拟音与音效库",
-    localUrl: "http://127.0.0.1:18890/shengcang-sound-library/?jt_ok=6e95ff3e#sound-library",
-    url: "https://aikingtai-ctrl.github.io/shengcang-sound-library/?jt_ok=6e95ff3e#sound-library",
+    localUrl: "http://127.0.0.1:18890/shengcang-sound-library/#sound-library",
+    url: "https://aikingtai-ctrl.github.io/shengcang-sound-library/#sound-library",
     lanOnly: false,
     desc: "本机 :18890 高速网关 + 国内双 CDN 零延迟在线试听与入轨，涵盖刀剑交锋、塞外狂风、渭城朝雨等全场景影视拟音。"
   },
   doc: {
     name: "《纪录片教学资源库》20,533 部课程档案",
-    localUrl: "http://127.0.0.1:18890/documentary-classroom-library/?jt_ok=6e95ff3e",
-    url: "https://aikingtai-ctrl.github.io/documentary-classroom-library/?jt_ok=6e95ff3e",
+    localUrl: "http://127.0.0.1:18890/documentary-classroom-library/",
+    url: "https://aikingtai-ctrl.github.io/documentary-classroom-library/",
     lanOnly: false,
     desc: "20,533 部经典纪录片教学切入点、课堂讨论命题与拉片解析。"
   },
   civilization: {
     name: "《中华文明影像库》76,325 件博物馆高清文物真迹",
-    localUrl: "http://127.0.0.1:18890/zhonghua-civilization-atlas/?v=58&jt_ok=6e95ff3e#era=%E5%95%86",
-    url: "https://aikingtai-ctrl.github.io/zhonghua-civilization-atlas/?v=58&jt_ok=6e95ff3e#era=%E5%95%86",
+    localUrl: "http://127.0.0.1:18890/zhonghua-civilization-atlas/?v=58#era=%E5%95%86",
+    url: "https://aikingtai-ctrl.github.io/zhonghua-civilization-atlas/?v=58#era=%E5%95%86",
     lanOnly: false,
     desc: "近万张历代器物、壁画、雕塑与书画真迹高清图与考证元数据。"
   },
   film: {
     name: "《影视参考图集》369.1 万镜大师电影分镜检索引擎",
-    localUrl: "http://127.0.0.1:18890/jintai-history-image-library/film.html?jt_ok=6e95ff3e",
-    url: "https://aikingtai-ctrl.github.io/jintai-history-image-library/film.html?jt_ok=6e95ff3e",
+    localUrl: "http://127.0.0.1:18890/jintai-history-image-library/film.html",
+    url: "https://aikingtai-ctrl.github.io/jintai-history-image-library/film.html",
     lanOnly: false,
     proofKey: "qwen21",
     desc: "369.1 万镜全球百四十大摄影体系与 400 大视觉流派大师电影分镜检索引擎。"
@@ -4953,8 +4953,8 @@ const JINTAI_PLATFORMS = {
   },
   workflow_hub: {
     name: "金泰 A 机 54 组严选工作流总表与极简检索台 (149 UI + 117 API)",
-    localUrl: "http://127.0.0.1:18925/?jt_ok=6e95ff3e",
-    url: "https://aikingtai-ctrl.github.io/jintai-workflow-hub/?jt_ok=6e95ff3e",
+    localUrl: "http://127.0.0.1:18925/",
+    url: "https://aikingtai-ctrl.github.io/jintai-workflow-hub/",
     lanOnly: false,
     proofKey: "rh_approved",
     desc: "54 组精选工作流族（A机 25 目录 100% 同步），支持按「画面毛病」1 秒反查工作流与 CLI 命令。"
@@ -4987,7 +4987,7 @@ const JINTAI_PLATFORMS = {
     name: "金泰 AI 无限画布与多模态工作台 (https://172.16.0.114:3000)",
     localUrl: "https://172.16.0.114:3000/",
     url: "https://172.16.0.114:3000/",
-    publicFallback: "https://aikingtai-ctrl.github.io/jintai-domestic-portal/?jt_ok=6e95ff3e",
+    publicFallback: "https://aikingtai-ctrl.github.io/jintai-domestic-portal/",
     lanOnly: true,
     proofKey: "overview",
     desc: "金泰内网生产画布 `https://172.16.0.114:3000`（支持 500 剧组容器并发）；同时为您打开 A 机 8×H100 实测真品验证总台。"
@@ -4996,7 +4996,7 @@ const JINTAI_PLATFORMS = {
     name: "A机 8×H100 SXM ComfyUI 0.45.0 并发集群 (172.16.0.10:8188–8195)",
     localUrl: "http://172.16.0.10:8188/",
     url: "http://172.16.0.10:8188/",
-    publicFallback: "https://aikingtai-ctrl.github.io/jintai-workflow-hub/?jt_ok=6e95ff3e",
+    publicFallback: "https://aikingtai-ctrl.github.io/jintai-workflow-hub/",
     lanOnly: true,
     proofKey: "qwen21",
     desc: "A机 8 卡 H100 生产集群 `:8188–8195`（ComfyUI 0.45.0 · 5,734 零冗余节点 · 394 套常驻工作流）。"
@@ -5005,7 +5005,7 @@ const JINTAI_PLATFORMS = {
     name: "A机 VoiceStudio + :8808 VoxCPM + :7868 Breeze-TTS-2 语音工坊",
     localUrl: "http://127.0.0.1:3900/",
     url: "http://172.16.0.10:3900/",
-    publicFallback: "https://aikingtai-ctrl.github.io/shengcang-sound-library/?jt_ok=6e95ff3e",
+    publicFallback: "https://aikingtai-ctrl.github.io/shengcang-sound-library/",
     lanOnly: true,
     proofKey: "overview",
     desc: "A机 `:3900` VoiceStudio + `:8808` VoxCPM + `:7868` Breeze-TTS-2 + `MelBandRoFormer/Seed-VC` 歌唱换声全栈语音集群。"
@@ -5014,7 +5014,7 @@ const JINTAI_PLATFORMS = {
     name: "A机 FaceFusion 3.9.2 H100 隔物修脸与超分工作台 (172.16.0.10:3910)",
     localUrl: "http://127.0.0.1:3910/",
     url: "http://172.16.0.10:3910/",
-    publicFallback: "https://aikingtai-ctrl.github.io/jintai-workflow-hub/?jt_ok=6e95ff3e",
+    publicFallback: "https://aikingtai-ctrl.github.io/jintai-workflow-hub/",
     lanOnly: true,
     proofKey: "hybrid18",
     desc: "A机 `:3910` 独立常驻 80 份校验 ONNX 模型（XSeg 隔镜框/刀刃修脸 + GPEN 2048 远景精修）。"
@@ -5029,12 +5029,7 @@ const JINTAI_PLATFORMS = {
   }
 };
 
-function preAuthorizeJintaiGate() {
-  try {
-    localStorage.setItem("jt_gate", JINTAI_GATE_TOKEN);
-    sessionStorage.setItem("jt_gate", JINTAI_GATE_TOKEN);
-  } catch (e) {}
-}
+function preAuthorizeJintaiGate() { /* public jt_gate auto-unlock disabled */ }
 
 function jumpToJintaiPlatform(key) {
   preAuthorizeJintaiGate();
